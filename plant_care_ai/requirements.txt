@@ -22,3 +22,11 @@ ollama>=0.2                # klient do lokalnego modelu llama3.2
 # --- Pomocnicze ---
 python-dotenv>=1.0         # wczytywanie kluczy z pliku .env
 numpy>=1.26
+
+# --- Do notebooków (podgląd zdjęć) ---
+matplotlib>=3.8
+jupyter>=1.0
+
+# --- Do wygenerowania sprawozdania w PDF (opcjonalne) ---
+markdown>=3.6
+fpdf2>=2.8
