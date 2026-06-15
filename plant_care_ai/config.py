@@ -39,9 +39,14 @@ CLIP_MODEL = os.getenv("CLIP_MODEL", "openai/clip-vit-base-patch32")
 # ----------------------------------------------------------------------------
 # MODEL EMBEDDINGÓW (RAG)
 # ----------------------------------------------------------------------------
-# Mały, szybki i dobry model do zamiany tekstu na wektory liczbowe.
-# Używamy go do wyszukiwania najtrafniejszych fragmentów artykułów.
-EMBEDDING_MODEL = os.getenv("EMBEDDING_MODEL", "sentence-transformers/all-MiniLM-L6-v2")
+# Model do zamiany tekstu na wektory liczbowe (embeddingi).
+# Wybieramy model WIELOJĘZYCZNY, bo użytkownik pyta po polsku, a artykuły
+# o pielęgnacji są zwykle po angielsku. Model wielojęzyczny rozumie oba
+# języki i potrafi dopasować polskie pytanie do angielskiego fragmentu.
+EMBEDDING_MODEL = os.getenv(
+    "EMBEDDING_MODEL",
+    "sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2",
+)
 
 
 # ----------------------------------------------------------------------------
