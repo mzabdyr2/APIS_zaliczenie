@@ -1,0 +1,24 @@
+# --- Interfejs graficzny ---
+streamlit>=1.33
+
+# --- Modele AI / uczenie maszynowe ---
+torch>=2.2                 # silnik obliczeniowy dla CLIP i embeddingów
+transformers>=4.40         # model CLIP (OpenAI CLIP ViT-B/32)
+sentence-transformers>=2.7 # model do embeddingów tekstu (RAG)
+Pillow>=10.0               # wczytywanie i obróbka obrazów
+
+# --- Baza wektorowa (RAG) ---
+faiss-cpu>=1.8             # szybkie wyszukiwanie najbliższych wektorów
+
+# --- Wyszukiwanie w internecie ---
+ddgs>=6.0                  # darmowe wyszukiwanie (DuckDuckGo) - fallback
+google-search-results>=2.4 # SerpAPI (opcjonalnie, wymaga klucza)
+requests>=2.31             # pobieranie stron WWW
+beautifulsoup4>=4.12       # wyciąganie tekstu z artykułów
+
+# --- Model językowy (lokalny) ---
+ollama>=0.2                # klient do lokalnego modelu llama3.2
+
+# --- Pomocnicze ---
+python-dotenv>=1.0         # wczytywanie kluczy z pliku .env
+numpy>=1.26
